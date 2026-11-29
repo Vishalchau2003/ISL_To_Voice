@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+islenv/
+.venv/
+
+# Trained model
+flex5_model.pkl
+
+# Raw training data
+dataset/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
